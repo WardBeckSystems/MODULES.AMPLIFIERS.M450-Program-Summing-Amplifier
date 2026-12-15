@@ -13,5 +13,5 @@ _Ward Beck M450 m 450 summing amplifier card x2_
 
 Rare Ward Beck m450 summing amp cards x2
 
-![M450 - Program Summing Amplifier - 94391684 - 01.jpg](<M450 - Program Summing Amplifier - 94391684 - 01.jpg>)
-![M450 - Program Summing Amplifier - 94391684 - 02.jpg](<M450 - Program Summing Amplifier - 94391684 - 02.jpg>)
+![M450 - Program Summing Amplifier - 94391684 - 01.jpg](<94391684 - 01.jpg>)
+![M450 - Program Summing Amplifier - 94391684 - 02.jpg](<94391684 - 02.jpg>)

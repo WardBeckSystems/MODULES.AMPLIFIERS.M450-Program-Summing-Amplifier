@@ -13,4 +13,4 @@ _Ward Beck  M450 summing amp card m 450_
 
 Good condition
 
-![M450 - Program Summing Amplifier - 105080176 - 01.jpg](<M450 - Program Summing Amplifier - 105080176 - 01.jpg>)
+![M450 - Program Summing Amplifier - 105080176 - 01.jpg](<105080176 - 01.jpg>)
