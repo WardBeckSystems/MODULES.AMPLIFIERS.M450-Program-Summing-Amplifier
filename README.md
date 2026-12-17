@@ -18,6 +18,8 @@ Ward-Beck Systems M450, 1974|7. Wiki page: [M450 on WBSps.ca](https://wardbecksy
 
 **For sale:** [2 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [10 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1975 - M450 - P05 - 1-1.jpg](MANUALS/1975%20-%20M450%20-%20P05%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
